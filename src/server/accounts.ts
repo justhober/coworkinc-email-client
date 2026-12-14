@@ -85,7 +85,7 @@ export async function addAccount(env: CloudflareEnv, userId: string, input: AddI
 	const [added] = await db.select({ id: accounts.id }).from(accounts).where(eq(accounts.email, email)).limit(1);
 	if (added) throw new AccountError("This address has already been added");
 	const [domain] = await db.select().from(domains).where(eq(domains.hostname, hostname)).limit(1);
-	if (domain && domain.zoneId !== EXTERNAL_ZONE_ID) throw new AccountError(`${hostname} is a domain of this Mailflare. Create a mailbox for it instead.`);
+	if (domain && domain.zoneId !== EXTERNAL_ZONE_ID) throw new AccountError(`${hostname} is a domain of this Hober Box. Create a mailbox for it instead.`);
 	const [primary] = await db.select({ id: users.id }).from(users).where(eq(users.isPrimaryAdmin, true)).limit(1);
 
 	const id = newId("eca");

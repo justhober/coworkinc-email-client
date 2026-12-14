@@ -1,6 +1,6 @@
 {
 	"name": "@mailflare/plugin-email-client",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": true,
 	"type": "module",
 	"exports": {
@@ -37,7 +37,7 @@
 		},
 		"sdk": "^1.0.0",
 		"isolated": true,
-		"repository": "coworkinc/plugin-email-client"
+		"repository": "justhober/coworkinc-email-client"
 	},
 	"dependencies": {
 		"@mailflare/plugin-sdk": "*"
