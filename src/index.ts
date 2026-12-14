@@ -11,7 +11,7 @@ function keyError(key: string | undefined): string | null {
  */
 export default definePlugin({
 	id: "email-client",
-	version: "1.0.0",
+	version: "1.0.2",
 	mailflare: ">=0.6.0",
 	name: "Email accounts",
 	description: "Add Gmail or any IMAP/SMTP account and use it inside the inbox.",
